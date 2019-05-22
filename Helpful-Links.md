@@ -1,0 +1,4 @@
+- https://stackoverflow.com/questions/47960743/html-audio-object-reporting-wrong-file-duration?rq=1
+- https://stackoverflow.com/questions/6312993/javascript-seconds-to-time-string-with-format-hhmmss
+- http://jonraasch.com/blog/javascript-style-node
+- https://stackoverflow.com/questions/40677265/how-to-get-custom-elements-working-in-firefox

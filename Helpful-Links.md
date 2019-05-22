@@ -2,3 +2,4 @@
 - https://stackoverflow.com/questions/6312993/javascript-seconds-to-time-string-with-format-hhmmss
 - http://jonraasch.com/blog/javascript-style-node
 - https://stackoverflow.com/questions/40677265/how-to-get-custom-elements-working-in-firefox
+- https://diveintohtml5.info/everything.html#audio-vorbis
